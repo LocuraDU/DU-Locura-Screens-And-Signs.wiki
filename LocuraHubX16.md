@@ -3,4 +3,5 @@
 - Screen/Sign > Advanced > Edit Content > Mode - LUA 
 
 # Use
-Install and edit your options at the top of the page. Do not edit anything below the options.
+- Install and edit your options at the top of the page. 
+- Do not edit anything below the options.
