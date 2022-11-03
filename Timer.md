@@ -1,5 +1,5 @@
 # Install LUA Code
-- Paste contents of "SCRIPTNAME.lua" into following...
+- Paste contents of "Timer_vX.X.lua" into following...
 - Screen/Sign > Advanced > Edit Content > Mode - LUA
 
 # Use
