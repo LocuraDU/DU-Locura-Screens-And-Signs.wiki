@@ -1,5 +1,5 @@
 # Install LUA Code
-- Paste contents of "LocuraHubX16_vX.X.lua" into following...
+- Paste contents of "LocuraHubX25_vX.X.lua" into following...
 - Screen/Sign > Advanced > Edit Content > Mode - LUA 
 
 # Use
